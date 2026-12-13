@@ -4,6 +4,7 @@
 `git remote add <url(https)>` - Links remote repo with local VS Code
 ---
 **Tracking, Staging, Committing** <br>
+---
 `git init` -- Creates a hidden .git file <br>
 `git status` --  Displays modified files in the repo. <br>
 `git add .` --  Stages all the changes present in the current directory. Basically saves every change done in VS Code locally. <br>
@@ -13,6 +14,7 @@
 `git log oneline` --  Displays a compact one line summary of each commit with shortened Commit IDs <br>
 ---
 **Branching, Merging and Inspecting History** <br>
+---
 Branches provide isolated lines of development so you can build and test features without affecting the `main` branch. <br>
 `git branch` -- Lists all local branches and marks active branch with *. <br>
 `git branch <name>` --  Creates a new branch inherting the exact state ogf your current branch. <br>
