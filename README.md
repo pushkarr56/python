@@ -9,4 +9,6 @@ I also already learned about strings, lists, dictionaries, for and while loops t
 ## Day 2 13/12/26
 Aaj bhi maine kind of git and github explore kiya, finally was able to fetch, merge and pull today. Its way too annoying to do it first time. Now i'll continue with my Python CS50 Lecture. Hopefully will do half of it.
 
+## Day 3 14/12/26
+Today I completed Introduction to programming course on kaggle with all of its exercises. Also i did start python course on kaggle, will hopefully complete it by today itself, will update.
 
